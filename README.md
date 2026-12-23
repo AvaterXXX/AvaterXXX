@@ -1,4 +1,6 @@
-# Avater
+## 统计卡片
+
+这四张图是第三方服务画的，不是 GitHub 自带功能。访问数计的是图片被加载的次数。
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=AvaterXXX&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
